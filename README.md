@@ -1,5 +1,7 @@
 # dsh-plot-digitizer
 
+**English** | [简体中文](README.zh.md)
+
 **Experimental v0.1 — agent-native local plot digitization for DeepSeek Harness.** Calibrate the axes on a single-panel paper figure, extract one colored series, correct individual points, and export CSV with reproducible provenance.
 
 > **Experimental / beta.** The included benchmark is synthetic. Real-paper ground-truth validation is still pending; do not treat extracted numbers as paper-grade without reviewing the overlay and correcting points manually. The independent utility/demand review approved the v0.1 analysis only, with this limitation disclosed. Complete at least 20 real-paper ground-truth cases before v1.0 or any stronger accuracy claim.
